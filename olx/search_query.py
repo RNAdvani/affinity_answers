@@ -90,50 +90,6 @@ def search_olx(query,headless = True, max_results=20):
         except:
             pass
         
-        if not listings:
-            selectors = ["[class*='item']", "[class*='listing']", "[class*='card']", "[class*='product']"]
-            for selector in selectors:
-                try:
-                    elements = driver.find_elements(By.CSS_SELECTOR, selector)
-                    for elem in elements[:10]:
-                        try:
-                            title = None
-                            price = 'N/A'
-                            
-                            title_selectors = ['h1', 'h2', 'h3', 'h4', '[data-aut-id*="title"]', '[class*="title"]']
-                            for ts in title_selectors:
-                                try:
-                                    title_elem = elem.find_element(By.CSS_SELECTOR, ts)
-                                    title = title_elem.text.strip()
-                                    if title and len(title) > 5:
-                                        break
-                                except NoSuchElementException:
-                                    continue
-                            
-                            if not title:
-                                title = elem.text.strip()
-                                if title and len(title) > 5:
-                                    title = title[:100]
-                            
-                            text = elem.text
-                            price_pattern = re.compile(r'₹[\d,]+')
-                            match = price_pattern.search(text)
-                            if match:
-                                price = match.group()
-                            
-                            if title and len(title) > 5:
-                                listings.append({
-                                    'Title': title,
-                                    'Price': price,
-                                    'Description': 'N/A'
-                                })
-                        except:
-                            continue
-                    if listings:
-                        break
-                except:
-                    continue
-        
         if len(listings) > max_results:
             listings = listings[:max_results]
         
