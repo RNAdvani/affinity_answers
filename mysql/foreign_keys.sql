@@ -1,0 +1,57 @@
+ELECT table_name, column_name
+FROM information_schema.columns
+WHERE table_schema = 'Rfam'
+AND column_name IN ('rfam_acc', 'clan_acc', 'seq_id', 'rfamseq_acc', 'ncbi_id');
+
+-- _annotated_file	rfam_acc
+-- _family_file	rfam_acc
+-- _overlap_membership	rfam_acc
+-- _post_process	rfam_acc
+-- alignment_and_tree	rfam_acc
+-- clan	clan_acc
+-- clan_database_link	clan_acc
+-- clan_literature_reference	clan_acc
+-- clan_membership	clan_acc
+-- clan_membership	rfam_acc
+-- database_link	rfam_acc
+-- dead_clan	clan_acc
+-- dead_family	rfam_acc
+-- family	rfam_acc
+-- family_author	rfam_acc
+-- family_literature_reference	rfam_acc
+-- family_long	rfam_acc
+-- family_ncbi	ncbi_id
+-- family_ncbi	rfam_acc
+-- features	rfamseq_acc
+-- full_region	rfam_acc
+-- full_region	rfamseq_acc
+-- genome	ncbi_id
+-- genome_temp	ncbi_id
+-- genseq	rfamseq_acc
+-- genseq_temp	rfamseq_acc
+-- html_alignment	rfam_acc
+-- keywords	rfam_acc
+-- matches_and_fasta	rfam_acc
+-- motif_family_stats	rfam_acc
+-- motif_matches	rfam_acc
+-- motif_matches	rfamseq_acc
+-- motif_ss_image	rfam_acc
+-- pdb_full_region	rfam_acc
+-- pdb_full_region_old	rfam_acc
+-- pdb_rfam_reg	rfam_acc
+-- pdb_rfam_reg	rfamseq_acc
+-- processed_data	rfam_acc
+-- pseudoknot	rfam_acc
+-- refseq_full_region	rfam_acc
+-- rfamseq	rfamseq_acc
+-- rfamseq	ncbi_id
+-- rfamseq_temp	rfamseq_acc
+-- rfamseq_temp	ncbi_id
+-- rnacentral_matches	rfamseq_acc
+-- rscape_annotations	rfam_acc
+-- secondary_structure_image	rfam_acc
+-- seed_region	rfam_acc
+-- seed_region	rfamseq_acc
+-- sunburst	rfam_acc
+-- taxonomy	ncbi_id
+-- taxonomy_websearch	ncbi_id

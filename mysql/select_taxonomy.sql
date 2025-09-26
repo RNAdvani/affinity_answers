@@ -1,0 +1,37 @@
+use Rfam;
+SELECT *  FROM taxonomy
+where species like '%tigris%' or species like '%Tigris%';
+-- 9694	Panthera tigris (tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_(tiger)	Panthera_tigris_(tiger)[9694]
+-- 9695	Panthera tigris sumatrae (Sumatran tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_sumatrae_(Sumatran_tiger)	Panthera_tigris_sumatra..[9695]
+-- 52180	Aspidoscelis tigris	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Scleroglossa; Scincomorpha; Teiioidea; Teiidae; Aspidoscelis; Aspidoscelis tigris group.	Aspidoscelis_tigris	Aspidoscelis_tigris[52180]
+-- 74533	Panthera tigris altaica (Amur tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_altaica_(Amur_tiger)	Panthera_tigris_altaica..[74533]
+-- 74534	Panthera tigris corbetti (Indochinese tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_corbetti_(Indochinese_tiger)	Panthera_tigris_corbett..[74534]
+-- 74535	Panthera tigris tigris (Bengal tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_tigris_(Bengal_tiger)	Panthera_tigris_tigris_..[74535]
+-- 75124	Cypraea tigris	Eukaryota; Metazoa; Mollusca; Gastropoda; Caenogastropoda; Hypsogastropoda; Littorinimorpha; Cypraeoidea; Cypraeidae; Cypraea.	Cypraea_tigris	Cypraea_tigris[75124]
+-- 88082	Crotalus tigris	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Scleroglossa; Serpentes; Colubroidea; Viperidae; Crotalinae; Crotalus.	Crotalus_tigris	Crotalus_tigris[88082]
+-- 101839	Squalius lepidus (Tigris dace)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Actinopterygii; Neopterygii; Teleostei; Ostariophysi; Cypriniformes; Cyprinidae; Squalius.	Squalius_lepidus_(Tigris_dace)	Squalius_lepidus_(Tigri..[101839]
+-- 110694	Tigrisoma lineatum	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Archosauria; Dinosauria; Saurischia; Theropoda; Coelurosauria; Aves; Neognathae; Ciconiiformes; Ardeidae; Tigrisoma.	Tigrisoma_lineatum	Tigrisoma_lineatum[110694]
+-- 122585	Aspidoscelis tigris maxima	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Scleroglossa; Scincomorpha; Teiioidea; Teiidae; Aspidoscelis; Aspidoscelis tigris group.	Aspidoscelis_tigris_maxima	Aspidoscelis_tigris_max..[122585]
+-- 171147	Aspidoscelis tigris aethiops	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Scleroglossa; Scincomorpha; Teiioidea; Teiidae; Aspidoscelis; Aspidoscelis tigris group.	Aspidoscelis_tigris_aethiops	Aspidoscelis_tigris_aet..[171147]
+-- 171148	Aspidoscelis tigris punctilinealis	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Scleroglossa; Scincomorpha; Teiioidea; Teiidae; Aspidoscelis; Aspidoscelis tigris group.	Aspidoscelis_tigris_punctilinealis	Aspidoscelis_tigris_pun..[171148]
+-- 171150	Aspidoscelis tigris septentrionalis	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Scleroglossa; Scincomorpha; Teiioidea; Teiidae; Aspidoscelis; Aspidoscelis tigris group.	Aspidoscelis_tigris_septentrionalis	Aspidoscelis_tigris_sep..[171150]
+-- 171151	Aspidoscelis tigris tigris	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Scleroglossa; Scincomorpha; Teiioidea; Teiidae; Aspidoscelis; Aspidoscelis tigris group.	Aspidoscelis_tigris_tigris	Aspidoscelis_tigris_tig..[171151]
+-- 175849	Pasteurella multocida subsp. tigris	Bacteria; Proteobacteria; Gammaproteobacteria; Pasteurellales; Pasteurellaceae; Pasteurella.	Pasteurella_multocida_subsp._tigris	Pasteurella_multocida[175849]
+-- 253258	Panthera tigris amoyensis (Amoy tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_amoyensis_(Amoy_tiger)	Panthera_tigris_amoyens..[253258]
+-- 290528	Microlophus tigris	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Iguania; Iguanidae; Tropidurinae; Microlophus.	Microlophus_tigris	Microlophus_tigris[290528]
+-- 327785	Mycteroperca tigris	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Actinopterygii; Neopterygii; Teleostei; Euteleostei; Neoteleostei; Acanthomorpha; Acanthopterygii; Percomorpha; Perciformes; Percoidei; Serranidae; Epinephelinae; Mycteroperca.	Mycteroperca_tigris	Mycteroperca_tigris[327785]
+-- 351403	Roboastra tigris	Eukaryota; Metazoa; Mollusca; Gastropoda; Heterobranchia; Euthyneura; Nudipleura; Nudibranchia; Doridina; Anadoridoidea; Polyceridae; Roboastra.	Roboastra_tigris	Roboastra_tigris[351403]
+-- 419130	Panthera tigris jacksoni (Malayan tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_jacksoni_(Malayan_tiger)	Panthera_tigris_jackson..[419130]
+-- 488314	Tigrisoma fasciatum	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Archosauria; Dinosauria; Saurischia; Theropoda; Coelurosauria; Aves; Neognathae; Ciconiiformes; Ardeidae; Tigrisoma.	Tigrisoma_fasciatum	Tigrisoma_fasciatum[488314]
+-- 494932	Leptopoma tigris	Eukaryota; Metazoa; Mollusca; Gastropoda; Caenogastropoda; Architaenioglossa; Cyclophoroidea; Cyclophoridae; Leptopoma.	Leptopoma_tigris	Leptopoma_tigris[494932]
+-- 644771	Panthera tigris sondaica (Javan tiger)	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia; Eutheria; Laurasiatheria; Carnivora; Feliformia; Felidae; Pantherinae; Panthera.	Panthera_tigris_sondaica_(Javan_tiger)	Panthera_tigris_sondaic..[644771]
+-- 702749	Calliostoma tigris	Eukaryota; Metazoa; Mollusca; Gastropoda; Vetigastropoda; Trochoidea; Calliostomatidae; Calliostoma.	Calliostoma_tigris	Calliostoma_tigris[702749]
+-- 886578	Archaius tigris	Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Lepidosauria; Squamata; Iguania; Acrodonta; Chamaeleonidae; Archaius.	Archaius_tigris	Archaius_tigris[886578]
+-- 993698	Diastema sp. tigrisDHJ01	Eukaryota; Metazoa; Arthropoda; Hexapoda; Insecta; Pterygota; Neoptera; Endopterygota; Lepidoptera; Glossata; Ditrysia; Noctuoidea; Noctuidae; Acontiinae; Diastema.	Diastema_sp._tigrisDHJ01	Diastema[993698]
+-- 993699	Diastema sp. tigrisDHJ02	Eukaryota; Metazoa; Arthropoda; Hexapoda; Insecta; Pterygota; Neoptera; Endopterygota; Lepidoptera; Glossata; Ditrysia; Noctuoidea; Noctuidae; Acontiinae; Diastema.	Diastema_sp._tigrisDHJ02	Diastema[993699]
+-- 1108890	Diastema sp. tigrisDHJ03	Eukaryota; Metazoa; Arthropoda; Hexapoda; Insecta; Pterygota; Neoptera; Endopterygota; Lepidoptera; Glossata; Ditrysia; Noctuoidea; Noctuidae; Acontiinae; Diastema.	Diastema_sp._tigrisDHJ03	Diastema[1108890]
+
+
+select ncbi_id from taxonomy
+where species like '%Sumatran Tiger%'
+-- 9695 
